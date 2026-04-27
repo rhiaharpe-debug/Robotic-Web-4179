@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>4179 - Tahisco Techs</title>
+        <link rel="stylesheet" href="../css/home/style.css">
+        <link rel="stylesheet" href="../css/home/footer.css">
+        <link rel="stylesheet" href="../css/outreach/article.css">
+        <link rel="stylesheet" href="../css/outreach/outreach.css">
+
+
+    </head>
+
+    <body>
+
+        <!-- > Navigation Bar -->
+        <header class="navbar">
+            <div class="nav-left">
+                <button class="nav-btn menu-toggle" id="menuToggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+
+            
+            <div class="nav-center">
+                <span class="nav-logo">4179</span>
+            </div>
+
+            <div class="nav-right">
+                <a href="../home.html" class="nav-action">HOME</a>
+            </div>
+        </header>
+
+        <!-- Side Drawer Menu-->
+            <div id="sideMenu" class ="side-menu">
+                <div class="side-menu-header">
+                    <div class="side-menu-logo">4179</div>
+                    <p class="side-menu-label">Navigation</p>
+                </div>
+                
+                <ul class="side-menu-list">
+                    <li><a href="../home.html#about">About Us<span>→</span></a></li>
+                    <li><a href="../home.html#robot">Our Robot<span>→</span></a></li>
+                    <li><a href="../home.html#team">Team Members<span>→</span></a></li>
+                    <li><a href="../support/support.html">Support Us<span>→</span></a></li>
+                    <li><a href="../home.html#contact">Contact<span>→</span></a></li>
+                    <li><a href="../gallery/gallery.html">Gallery<span>→</span></a></li>
+                    <li><a href="outreach.html">Outreach<span>→</span></a></li>
+                </ul>
+            </div>
+        <!-- Background Overlay -->
+        <div id="overlay" class="overlay"></div>
+
+        <!-- Out Reach Page-->
+        <main class="outreach-page">
+            <section class="outreach-hero">
+                <p class="section-kicker">Community Impact</p>
+                <h1>STEM Outreach</h1>
+                <p>
+                    Sharing robotics, engineering, and problem-solving with our community.
+                </p>
+            </section>
+
+            <section class="outreach-articles">
+                <h2>Latest Stories</h2>
+
+                <div class="outreach-articles-grid">
+                    <article class="outreach-card">
+                        <p class="card-tag">Outreach</p>
+                        <h3>Bringing Robotics to Our Community</h3>
+                        <p>
+                            Team 4179 shares hands-on robotics and engineering with students and families.
+                        </p>
+                        <p class="article-meta-small">April 2026 · Outreach</p>
+                        <a href="article-1.html">Read Article <span>→</span></a>
+                    </article>
+
+                    <article class="outreach-card">
+                        <p class="card-tag">Outreach</p>
+                        <h3>STEM Workshop at Elementary School</h3>
+                        <p>
+                            We hosted a hands-on robotics workshop where students explored basic engineering 
+                            concepts through interactive demonstrations and team activities.
+                        </p>
+                        <p class="article-meta-small">April 2026 · Outreach</p>
+                        <a href="article-2.html">Read Article <span>→</span></a>
+                    </article>
+
+                    <article class="outreach-card">
+                        <p class="card-tag">Outreach</p>
+                        <h3>Preparing for Outreach Events</h3>
+                        <p>
+                            Before every outreach event, our team carefully prepares demonstrations, 
+                            robot systems, and presentation materials.
+                        </p>
+                        <p class="article-meta-small">April 2026 · Outreach</p>
+                        <a href="article-2.html">Read Article <span>→</span></a>
+                    </article>
+                </div>
+
+            </section>
+        </main>
+
+
+
+        <script>
+            const menuToggle = document.getElementById('menuToggle');
+            const sideMenu = document.getElementById('sideMenu');
+            const overlay = document.getElementById('overlay');
+
+            menuToggle.addEventListener('click', () => {
+                menuToggle.classList.toggle('open');
+                sideMenu.classList.toggle('open');
+                overlay.classList.toggle('show');
+            });
+
+            overlay.addEventListener('click', () => {
+                menuToggle.classList.remove('open');
+                sideMenu.classList.remove('open');
+                overlay.classList.remove('show');
+            });
+
+            document.querySelectorAll('.side-menu a').forEach(link => {
+                link.addEventListener('click', () => {
+                    menuToggle.classList.remove('open');
+                    sideMenu.classList.remove('open');
+                    overlay.classList.remove('show');
+                });
+            });
+        </script>
+
+        <footer class="footer">
+
+            <!-- Brand + Mission -->
+            <div class="footer-brand-block">
+                <div class="footer-logo">4179</div>
+                <p class="footer-mission">
+                    Exploring robotics, inspiring innovation, and empowering future engineers.
+                </p>
+
+                <div class="footer-cta">
+                    <a href="../home.html#about">About Our Mission</a>
+                    <br>
+                    <a href="../home.html#join">Join Us</a>
+                </div>
+            </div>
+
+            <!-- Multi-column Navigation -->
+            <div class="footer-nav">
+                <div class="footer-col">
+                    <h4>TEAM</h4>
+                    <a href="../home.html#about">About Us</a>
+                    <br>
+                    <a href="../home.html#team">Members</a>
+                    <br>
+                    <a href="../home.html#robot">Our Robot</a>
+                    <br>
+                    <a href="../home.html#sponsors">Sponsors</a>
+                </div>
+
+                <div class="footer-col">
+                    <h4>ROBOTICS</h4>
+                    <a href="../gallery/gallery.html">View Gallery</a>
+                    <br>
+                    <a href="outreach.html">STEM Outreach</a>
+                    <br>
+                    <a href="#news">News</a>
+                </div>
+
+                <div class="footer-col">
+                    <h4>RESOURCES</h4>
+                    <a href="../home.html#contact">Contact Us</a>
+                    <br>
+                    <a href="../support/support.html">Support Us</a>
+                    <br>
+                    <a href="../home.html#events">Events</a>
+                </div>
+            </div>
+
+            <!-- Legal -->
+            <div class="footer-bottom">
+                <span>© 2026 FRC Team 4179 — Tahisco Techs Robotics</span>
+                <span>Page Last Updated: Apr 23, 2026</span>
+                <span>Page Editor: Rhiannon Harpe</span>
+            </div>
+
+        </footer>
+
+    </body>
+</html>

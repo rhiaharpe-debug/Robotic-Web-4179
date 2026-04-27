@@ -1,0 +1,112 @@
+
+/* Volunteer section */
+.volunteer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    margin-top: 46px;
+}
+
+.volunteer-card {
+    background: #151515;
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 16px;
+    padding: 30px;
+    transition: 0.25s ease;
+}
+
+.volunteer-card:hover {
+    transform: translateY(-6px);
+    background: linear-gradient(180deg, #7d001f 0%, #5b0017 100%);
+    border-color: #ff1744;
+    box-shadow: 0 12px 36px rgba(255, 23, 68, 0.12);
+}
+
+.volunteer-icon {
+    width: 52px;
+    height: 52px;
+    margin-bottom: 18px;
+}
+
+.volunteer-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.volunteer-card:hover .volunteer-icon img {
+    transform: scale(1.1);
+    transition: 0.25s ease;
+}
+
+.volunteer-icon img {
+    filter: drop-shadow(0 0 6px rgba(255, 23, 68, 0.3));
+}
+
+.volunteer-card h3 {
+    color: #ff1744;
+    font-size: 28px;
+    margin: 0 0 14px;
+}
+
+.volunteer-card p {
+    color: rgba(255,255,255,0.78);
+    line-height: 1.65;
+    margin-bottom: 20px;
+}
+
+.volunteer-tags {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 18px 0 24px;
+}
+
+.volunteer-tags span {
+    background: rgba(255,255,255,0.08);
+    color: rgba(255,255,255,0.78);
+    padding: 6px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.volunteer-btn {
+    display: inline-block;
+    padding: 10px 16px;
+    border-radius: 8px;
+    background: rgba(255,255,255,0.08);
+    color: white;
+    text-decoration: none;
+    border: 1px solid rgba(255,255,255,0.15);
+    font-weight: 600;
+    transition: 0.25s ease;
+    cursor: pointer;
+}
+
+.volunteer-btn:hover {
+    background: #ff1744;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(255,23,68,0.3);
+}
+
+.volunteer-impact {
+    margin-top: 48px;
+    padding: 34px;
+    border-left: 5px solid #ff1744;
+    background: linear-gradient(90deg, rgba(255,23,68,0.14), rgba(255,23,68,0.02));
+    border-radius: 12px;
+}
+
+.volunteer-impact h3 {
+    font-size: 30px;
+    margin: 0 0 12px;
+}
+
+.volunteer-impact p {
+    font-size: 20px;
+    line-height: 1.65;
+    color: rgba(255,255,255,0.82);
+    max-width: 900px;
+}

@@ -1,0 +1,119 @@
+/* Gallery Page */
+.gallery-page {
+    background: #0a0a0a;
+    padding: 100px 60px;
+    min-height: 100vh;
+    color: white;
+}
+
+/* Title */
+.gallery-hero {
+    max-width: 820px;
+    margin-bottom: 60px;
+}
+
+.gallery-hero h1 {
+    font-size: 72px;
+    line-height: 1;
+    margin: 10px 0 20px;
+}
+
+.gallery-hero p {
+    color: rgba(255,255,255,0.72);
+    font-size: 20px;
+    line-height: 1.6;
+}
+/* Featured Four Cards*/
+.featured-gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 90px;
+}
+
+/* Card */
+.gallery-card {
+    position: relative;
+    height: 280px;
+    border-radius: 12px;
+    overflow: hidden;
+    cursor: pointer;
+    border: 1px solid rgba(255,255,255,0.08);
+}
+
+/* Image (placeholder) */
+.gallery-image {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, #1a1a1a, #0f0f0f);
+    transition: 0.4s ease;
+}
+
+/* Overlay */
+.gallery-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: flex-end;
+    padding: 22px;
+    background: linear-gradient(180deg, #7d001f 0%, #5b0017 100%);
+}
+
+/* Title */
+.gallery-overlay h3 {
+    font-size: 24px;
+    margin: 0;
+    transition: 0.3s ease;
+}
+
+/* Hover */
+.gallery-card:hover .gallery-image {
+    
+    transform: scale(1.08);
+}
+
+.gallery-card:hover .gallery-overlay h3 {
+    color: #ff1744;
+}
+
+/* Photo Archive */
+.photo-archive {
+    border-top: 1px solid rgba(255,255,255,0.12);
+    padding-top: 55px;
+}
+
+.archive-header {
+    max-width: 980px;
+    margin-bottom: 50px;
+}
+
+.archive-header h2 {
+    font-size: 32px;
+    margin: 0 0 18px;
+}
+
+.archive-header p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: rgba(255,255,255,0.78);
+    margin: 0;
+}
+
+/* Image Wall*/
+.archive-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+.archive-item {
+    height: 230px;
+    background: linear-gradient(180deg, #7d001f 0%, #5b0017 100%);
+    border: 1px solid rgba(255,255,255,0.06);
+    transition: 0.25s ease;
+}
+
+.archive-item:hover {
+    transform: scale(1.015);
+    border-color: rgba(255,255,255,0.18);
+}

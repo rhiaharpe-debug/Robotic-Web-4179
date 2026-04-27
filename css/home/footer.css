@@ -1,0 +1,113 @@
+/* Footer Base */
+.footer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 60px;
+    justify-content: space-between;
+    align-items: flex-start;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 60px 40px;
+}
+
+/* Brand Block */
+.footer-brand-block {
+    flex: 1;
+    min-width: 280px;
+    max-width: 350px;
+}
+
+.footer-logo {
+    font-size: 48px;
+    font-weight: bold;
+    color: #FF1744;
+    text-shadow: 0 0 12px #A00000;
+    margin-bottom: 12px;
+}
+
+.footer-mission {
+    color: #ccc;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.footer-cta a {
+    display: inline-block;
+    margin: 5px 12px;
+    color: #FF1744;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.footer-cta a:hover {
+    text-shadow: 0 0 10px #FF1744;
+}
+ 
+/* Navigation Columns */
+.footer-nav {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 60px;
+    flex: 2;
+}
+
+.footer-col h4 {
+    color: #FF1744;
+    font-size: 18px;
+    margin-bottom: 16px;
+}
+
+.footer-col a {
+    display: inline-block;
+    color: #E5E5E5;
+    text-decoration: none;
+    padding: 8px 0;
+    margin: 2px 0; 
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.footer-col a:hover {
+    color: #FF1744;
+    text-shadow: 0 0 8px #A00000;
+}
+
+/* Bottom Legal Section */
+.footer-bottom {
+    text-align: center;
+    margin-top: 60px;
+    padding-top: 25px;
+    border-top: 1px solid #FF1744;
+    font-size: 13px;
+    color: #777;
+    line-height: 1.6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.footer-bottom span {
+    white-space: nowrap;
+}
+.footer-bottom span:hover {
+    color: #FF1744
+}
+
+/* Fade-in animation*/
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.gallery-page ul {
+    list-style: none;
+    padding: 0;
+}

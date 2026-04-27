@@ -1,0 +1,1076 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>4179 - Tahisco Techs</title>
+        <link rel="stylesheet" href="../css/home/style.css">
+        <link rel="stylesheet" href="../css/home/footer.css">
+        <link rel="stylesheet" href="../css/support/support.css">
+        <link rel="stylesheet" href="../css/support/volunteer.css">
+        <link rel="stylesheet" href="../css/support/wishlist.css">
+        <link rel="stylesheet" href="../css/support/style.css">
+    </head>
+
+    <body>
+
+        <!-- > Navigation Bar -->
+        <header class="navbar">
+            <div class="nav-left">
+                <button class="nav-btn menu-toggle" id="menuToggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+
+            
+            <div class="nav-center">
+                <span class="nav-logo">4179</span>
+            </div>
+
+            <div class="nav-right">
+                <a href="../home.html" class="nav-action">HOME</a>
+            </div>
+        </header>
+
+        <!-- Side Drawer Menu-->
+            <div id="sideMenu" class ="side-menu">
+                <div class="side-menu-header">
+                    <div class="side-menu-logo">4179</div>
+                    <p class="side-menu-label">Navigation</p>
+                </div>
+                
+                <ul class="side-menu-list">
+                    <li><a href="../home.html#about">About Us<span>→</span></a></li>
+                    <li><a href="../home.html#robot">Our Robot<span>→</span></a></li>
+                    <li><a href="../home.html#team">Team Members<span>→</span></a></li>
+                    <li><a href="support.html">Support Us<span>→</span></a></li>
+                    <li><a href="../home.html#contact">Contact<span>→</span></a></li>
+                    <li><a href="../gallery/gallery.html">Gallery<span>→</span></a></li>
+                    <li><a href="../outreach/outreach.html">Outreach<span>→</span></a></li>
+                </ul>
+            </div>
+        <!-- Background Overlay -->
+        <div id="overlay" class="overlay"></div>
+
+        <!-- Hero Page -->
+         <section class="support-hero">
+            <div class="support-hero-overlay"></div>
+
+            <div class="support-hero-content">
+                <p class="section-kicker">Support Our Mission</p>
+                <h1>Support Team 4179</h1>
+                <p>
+                    Help us build robots, grow student engineers, and bring STEM opportunities
+                    to our community.
+                </p>
+                <a href="#financial" class="support-hero-btn">Explore Ways to Support →</a>
+            </div>
+        </section>
+
+        <!-- Section Tabs -->
+        <div class="support-tabs">
+            <div class="tab-indicator"></div>
+
+            <button class="support-tab active" data-target="financial">Financial Support</button>
+            <button class="support-tab" data-target="materials">Material Support</button>
+            <button class="support-tab" data-target="volunteer">Volunteer Support</button>
+        </div>
+
+        <!-- Sections -->
+        <main class="support-page">
+            <!-- Financial Section -->
+            <section id="financial" class="support-panel active">
+                <div class="section-header">
+                    <p class="section-kicker">Financial Support</p>
+                    <h2>Sponsorship Levels</h2>
+                    <p class="support-intro">
+                        Financial support helps Team 4179 cover robot parts, registration fees,
+                        travel expenses, tools, materials, and outreach activities.
+                    </p>
+                </div>
+
+                <div class="sponsor-levels">
+
+                    <div class="sponsor-level" onclick="goToContact('Spark Supporter ($1–$50)')">
+                        <div class="level-info">
+                            <p class="level-range">$1 – $50</p>
+                            <h3>Spark Supporter</h3>
+                            <p>
+                                Helps provide small but meaningful support for supplies, tools,
+                                and team operations throughout the season.
+                            </p>
+                        </div>
+
+                        <div class="level-logos">
+                            <button class="sponsor-logo">Logo</button>
+                            <button class="sponsor-logo">Logo</button>
+                        </div>
+                    </div>
+
+                    <div class="sponsor-level" onclick="goToContact('Gear Builder ($51–$500)')">
+                        <div class="level-info">
+                            <p class="level-range">$51 – $500</p>
+                            <h3>Gear Builder</h3>
+                            <p>
+                                Supports robot components, workshop materials, and student
+                                learning opportunities during build season.
+                            </p>
+                        </div>
+
+                        <div class="level-logos">
+                            <button class="sponsor-logo">Logo</button>
+                            <button class="sponsor-logo">Logo</button>
+                        </div>
+                    </div>
+
+                    <div class="sponsor-level" onclick="goToContact('Circuit Partner ($501–$3000)')">
+                        <div class="level-info">
+                            <p class="level-range">$501 – $3000</p>
+                            <h3>Circuit Partner</h3>
+                            <p>
+                                Provides major support for robot development, competition
+                                preparation, outreach, and team growth.
+                            </p>
+                        </div>
+
+                        <div class="level-logos">
+                            <button class="sponsor-logo">Logo</button>
+                            <button class="sponsor-logo">Logo</button>
+                        </div>
+                    </div>
+
+                    <div class="sponsor-level" onclick="goToContact('Titanium Sponsor ($3000+)')">
+                        <div class="level-info">
+                            <p class="level-range">$3000+</p>
+                            <h3>Titanium Sponsor</h3>
+                            <p>
+                                Represents top-level support for Team 4179’s season, including
+                                competition costs, robot systems, outreach, and long-term program development.
+                            </p>
+                        </div>
+
+                        <div class="level-logos">
+                            <button class="sponsor-logo">Logo</button>
+                            <button class="sponsor-logo">Logo</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="financial-contact" class="support-contact">
+                    <div class="support-contact-info">
+                        <p class="section-kicker">Start a Partnership</p>
+                        <h2>Interested in Sponsoring Team 4179?</h2>
+                        <p>
+                            Your support helps students gain hands-on engineering experience,
+                            build competitive robots, travel to events, and share STEM with our community.
+                        </p>
+
+                        <div class="contact-note">
+                            <strong>No commitment required.</strong>
+                            <span>Start the conversation and we'll help you find the right sponsorship level.</span>
+                        </div>
+                    </div>
+
+                    <form class="support-contact-form">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="text" placeholder="Organization / Company">
+                        <input type="email" placeholder="Email Address" required>
+
+                        <select required>
+                            <option value="">Sponsorship Interest</option>
+                            <option value="Spark Supporter ($1–$50)">Spark Supporter ($1–$50)</option>
+                            <option value="Gear Builder ($51–$500)">Gear Builder ($51–$500)</option>
+                            <option value="Circuit Partner ($501–$3000)">Circuit Partner ($501–$3000)</option>
+                            <option value="Titanium Sponsor ($3000+)">Titanium Sponsor ($3000+)</option>
+                            <option value="Not sure yet">Not sure yet</option>
+                        </select>
+
+                        <textarea placeholder="Tell us how you would like to support the team..." required></textarea>
+
+                        <button type="submit">Reach Out to Us</button>
+                    </form>
+                </div>
+            </section>
+
+            <!-- Materials  Section -->
+            <section id="materials" class="support-panel">
+                <div class="section-header">
+                    <p class="section-kicker">Material Support</p>
+                    <h2>Team Wishlist</h2>
+                    <p class="support-intro">
+                            Every donated tool, part, and supply helps Team 4179 build, test, compete,
+                            and give students hands-on engineering experience.
+                    </p>
+
+                    <div class="wishlist-toolbar">
+                        <input id="wishlistSearch" type="text" placeholder="🔍 Search wishlist items...">
+
+                        <div class="filter-buttons">
+                            <button class="active" data-filter="all">All</button>
+                            <button data-filter="tools">Tools</button>
+                            <button data-filter="electronics">Electronics</button>
+                            <button data-filter="machines">Machines</button>
+                            <button data-filter="high">High Priority</button>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="wishlist-category">Tools & Workshop</p>
+
+                <div class="wishlist-grid">
+
+                    <div class="wishlist-card urgent-card"
+                         data-category="tools"
+                         data-priority="high"
+                         data-item="Team Laptop"
+                         data-type="Tools & Workshop">
+                        <p class="item-type">Tool</p>
+                        <h3>Team Laptop</h3>
+                        <p>Use for programming, design, and robot coding.</p>
+
+                        <div class="wishlist-meta">
+                            <span class="priority high">High Priority</span>
+                            <span class="status">Needed</span>
+                        </div>
+
+                        <div class="wishlist-actions">
+                            <button class="btn-primary wishlist-add-btn" type="button">+ Add Item</button>
+                            <button class="btn-secondary wishlist-ask-btn" type="button">
+                                Ask About This
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="wishlist-card"
+                         data-category="tools"
+                         data-priority="high"
+                         data-item="Hack Saws"
+                         data-type="Tools & Workshop">
+                        <p class="item-type">Tool</p>
+                        <h3>Hack Saws</h3>
+                        <p>Used for cutting metal, plastic, and robot frame materials during build season.</p>
+
+                        <div class="wishlist-meta">
+                            <span class="priority high">High Priority</span>
+                            <span class="status">Needed</span>
+                        </div>
+
+                        <div class="wishlist-actions">
+                            <button class="btn-primary wishlist-add-btn" type="button">+ Add Item</button>
+                            <button class="btn-secondary wishlist-ask-btn" type="button">
+                                Ask About This
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="wishlist-card urgent-card"
+                         data-category="tools"
+                         data-priority="high"
+                         data-item="Hand Drills"
+                         data-type="Tools & Workshop">
+                        <p class="item-type">Tool</p>
+                        <h3>Hand Drills</h3>
+                        <p>Useful for robot assembly, pit repairs, and general workshop tasks.</p>
+
+                        <div class="wishlist-meta">
+                            <span class="priority high">High Priority</span>
+                            <span class="status">Needed</span>
+                        </div>
+
+                        <div class="wishlist-actions">
+                            <button class="btn-primary wishlist-add-btn" type="button">+ Add Item</button>
+                            <button class="btn-secondary wishlist-ask-btn" type="button">
+                                Ask About This
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="wishlist-card"
+                         data-category="tools"
+                         data-priority="medium"
+                         data-item="Spring Loaded Center Punch"
+                         data-type="Tools & Workshop">
+                        <p class="item-type">Tool</p>
+                        <h3>Spring Loaded Center Punch</h3>
+                        <p>Helps mark precise drilling points for metal and structural components.</p>
+
+                        <div class="wishlist-meta">
+                            <span class="priority medium">Medium Priority</span>
+                            <span class="status">Needed</span>
+                        </div>
+
+                        <div class="wishlist-actions">
+                            <button class="btn-primary wishlist-add-btn" type="button">+ Add Item</button>
+                            <button class="btn-secondary wishlist-ask-btn" type="button">
+                                Ask About This
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="wishlist-card"
+                         data-category="tools"
+                         data-priority="medium"
+                         data-item="Deburring Tool"
+                         data-type="Tools & Workshop">
+                        <p class="item-type">Tool</p>
+                        <h3>Deburring Tool</h3>
+                        <p>Used to smooth sharp edges after cutting or drilling robot parts.</p>
+
+                        <div class="wishlist-meta">
+                            <span class="priority medium">Medium Priority</span>
+                            <span class="status">Needed</span>
+                        </div>
+
+                        <div class="wishlist-actions">
+                            <button class="btn-primary wishlist-add-btn" type="button">+ Add Item</button>
+                            <button class="btn-secondary wishlist-ask-btn" type="button">
+                                Ask About This
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="wishlist-card"
+                         data-category="tools"
+                         data-priority="high"
+                         data-item="Diagonal Cutters"
+                         data-type="Tools & Workshop">
+                        <p class="item-type">Tool</p>
+                        <h3>Diagonal Cutters</h3>
+                        <p>Helpful for cutting wires, zip ties, and small materials during wiring and repairs.</p>
+
+                        <div class="wishlist-meta">
+                            <span class="priority high">High Priority</span>
+                            <span class="status">Needed</span>
+                        </div>
+
+                        <div class="wishlist-actions">
+                            <button class="btn-primary wishlist-add-btn" type="button">+ Add Item</button>
+                            <button class="btn-secondary wishlist-ask-btn" type="button">
+                                Ask About This
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="wishlist-card"
+                         data-category="tools"
+                         data-priority="medium"
+                         data-item="Hand Files"
+                         data-type="Tools & Workshop">
+                        <p class="item-type">Tool</p>
+                        <h3>Hand Files</h3>
+                        <p>Used for shaping and smoothing metal, plastic, and 3D printed parts.</p>
+
+                        <div class="wishlist-meta">
+                            <span class="priority medium">Medium Priority</span>
+                            <span class="status">Needed</span>
+                        </div>
+
+                        <div class="wishlist-actions">
+                            <button class="btn-primary wishlist-add-btn" type="button">+ Add Item</button>
+                            <button class="btn-secondary wishlist-ask-btn" type="button">
+                                Ask About This
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="wishlist-card"
+                         data-category="tools"
+                         data-priority="medium"
+                         data-item="Zip Tie Gun"
+                         data-type="Tools & Workshop">
+                        <p class="item-type">Tool</p>
+                        <h3>Zip Tie Gun</h3>
+                        <p>Helps secure wiring cleanly and consistently across the robot.</p>
+
+                        <div class="wishlist-meta">
+                            <span class="priority medium">Medium Priority</span>
+                            <span class="status">Needed</span>
+                        </div>
+
+                        <div class="wishlist-actions">
+                            <button class="btn-primary wishlist-add-btn" type="button">+ Add Item</button>
+                            <button class="btn-secondary wishlist-ask-btn" type="button">
+                                Ask About This
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="wishlist-card urgent-card"
+                         data-category="electronics"
+                         data-priority="high"
+                         data-item="Soldering Iron"
+                         data-type="Tools & Workshop">
+                        <p class="item-type">Electronics Tool</p>
+                        <h3>Soldering Iron</h3>
+                        <p>Useful for electrical repairs, wiring practice, and electronics work.</p>
+
+                        <div class="wishlist-meta">
+                            <span class="priority high">High Priority</span>
+                            <span class="status">Needed</span>
+                        </div>
+
+                        <div class="wishlist-actions">
+                            <button class="btn-primary wishlist-add-btn" type="button">+ Add Item</button>
+                            <button class="btn-secondary wishlist-ask-btn" type="button">
+                                Ask About This
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="wishlist-card"
+                         data-category="tools"
+                         data-priority="high"
+                         data-item="Hardware Organizers"
+                         data-type="Tools & Workshop">
+                        <p class="item-type">Storage</p>
+                        <h3>Hardware Organizers</h3>
+                        <p>Helps sort bolts, nuts, electrical parts, and small robot hardware.</p>
+
+                        <div class="wishlist-meta">
+                            <span class="priority high">High Priority</span>
+                            <span class="status">Needed</span>
+                        </div>
+
+                        <div class="wishlist-actions">
+                            <button class="btn-primary wishlist-add-btn" type="button">+ Add Item</button>
+                            <button class="btn-secondary wishlist-ask-btn" type="button">
+                                Ask About This
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="wishlist-card"
+                         data-category="tools"
+                         data-priority="medium"
+                         data-item="Ratcheting Close-Ended Wrenches"
+                         data-type="Tools & Workshop">
+                        <p class="item-type">Tool</p>
+                        <h3>Ratcheting Close-Ended Wrenches</h3>
+                        <p>Helpful for fast assembly and repairs in tight spaces on the robot.</p>
+
+                        <div class="wishlist-meta">
+                            <span class="priority medium">Medium Priority</span>
+                            <span class="status">Needed</span>
+                        </div>
+
+                        <div class="wishlist-actions">
+                            <button class="btn-primary wishlist-add-btn" type="button">+ Add Item</button>
+                            <button class="btn-secondary wishlist-ask-btn" type="button">
+                                Ask About This
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="wishlist-card"
+                         data-category="tools"
+                         data-priority="high"
+                         data-item="T-Handle Allen Keys"
+                         data-type="Tools & Workshop">
+                        <p class="item-type">Tool</p>
+                        <h3>T-Handle Allen Keys</h3>
+                        <p>Used for quickly tightening and removing hex screws during robot work.</p>
+
+                        <div class="wishlist-meta">
+                            <span class="priority high">High Priority</span>
+                            <span class="status">Needed</span>
+                        </div>
+
+                        <div class="wishlist-actions">
+                            <button class="btn-primary wishlist-add-btn" type="button">+ Add Item</button>
+                            <button class="btn-secondary wishlist-ask-btn" type="button">
+                                Ask About This
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="wishlist-card"
+                         data-category="tools"
+                         data-priority="low"
+                         data-item="Trash Can"
+                         data-type="Tools & Workshop">
+                        <p class="item-type">Workshop Supply</p>
+                        <h3>Trash Can</h3>
+                        <p>Helps keep our workspace clean and safe during build season.</p>
+
+                        <div class="wishlist-meta">
+                            <span class="priority low">Low Priority</span>
+                            <span class="status">Needed</span>
+                        </div>
+
+                        <div class="wishlist-actions">
+                            <button class="btn-primary wishlist-add-btn" type="button">+ Add Item</button>
+                            <button class="btn-secondary wishlist-ask-btn" type="button">
+                                Ask About This
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+
+                <p class="wishlist-category">Equipment & Machines</p>
+
+                <div class="wishlist-grid">
+
+                    <div class="wishlist-card urgent-card"
+                         data-category="electronics"
+                         data-priority="high"
+                         data-item="Battery Voltage Reader"
+                         data-type="Equipment & Machines">
+                        <p class="item-type">Electronics</p>
+                        <h3>Battery Voltage Reader</h3>
+                        <p>Used to check robot battery health before testing, practice, and competition matches.</p>
+
+                        <div class="wishlist-meta">
+                            <span class="priority high">High Priority</span>
+                            <span class="status">Needed</span>
+                        </div>
+
+                        <div class="wishlist-actions">
+                            <button class="btn-primary wishlist-add-btn" type="button">+ Add Item</button>
+                            <button class="btn-secondary wishlist-ask-btn" type="button">
+                                Ask About This
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="wishlist-card"
+                         data-category="machines"
+                         data-priority="high"
+                         data-item="Drill Press"
+                         data-type="Equipment & Machines">
+                        <p class="item-type">Machine</p>
+                        <h3>Drill Press</h3>
+                        <p>Provides safer, more accurate drilling for metal, wood, and robot parts.</p>
+
+                        <div class="wishlist-meta">
+                            <span class="priority high">High Priority</span>
+                            <span class="status">Needed</span>
+                        </div>
+
+                        <div class="wishlist-actions">
+                            <button class="btn-primary wishlist-add-btn" type="button">+ Add Item</button>
+                            <button class="btn-secondary wishlist-ask-btn" type="button">
+                                Ask About This
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="wishlist-card"
+                         data-category="machines"
+                         data-priority="high"
+                         data-item="Band Saw"
+                         data-type="Equipment & Machines">
+                        <p class="item-type">Machine</p>
+                        <h3>Band Saw</h3>
+                        <p>Useful for cutting metal, plastic, and other materials for robot fabrication.</p>
+
+                        <div class="wishlist-meta">
+                            <span class="priority high">High Priority</span>
+                            <span class="status">Needed</span>
+                        </div>
+
+                        <div class="wishlist-actions">
+                            <button class="btn-primary wishlist-add-btn" type="button">+ Add Item</button>
+                            <button class="btn-secondary wishlist-ask-btn" type="button">
+                                Ask About This
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="wishlist-card"
+                         data-category="machines"
+                         data-priority="medium"
+                         data-item="Belt Sander"
+                         data-type="Equipment & Machines">
+                        <p class="item-type">Machine</p>
+                        <h3>Belt Sander</h3>
+                        <p>Helps smooth edges and finish parts after cutting or machining.</p>
+
+                        <div class="wishlist-meta">
+                            <span class="priority medium">Medium Priority</span>
+                            <span class="status">Needed</span>
+                        </div>
+
+                        <div class="wishlist-actions">
+                            <button class="btn-primary wishlist-add-btn" type="button">+ Add Item</button>
+                            <button class="btn-secondary wishlist-ask-btn" type="button">
+                                Ask About This
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="wishlist-card"
+                         data-category="machines"
+                         data-priority="medium"
+                         data-item="Jig Saw"
+                         data-type="Equipment & Machines">
+                        <p class="item-type">Machine</p>
+                        <h3>Jig Saw</h3>
+                        <p>Used for cutting custom shapes and materials during prototyping and fabrication.</p>
+
+                        <div class="wishlist-meta">
+                            <span class="priority medium">Medium Priority</span>
+                            <span class="status">Needed</span>
+                        </div>
+
+                        <div class="wishlist-actions">
+                            <button class="btn-primary wishlist-add-btn" type="button">+ Add Item</button>
+                            <button class="btn-secondary wishlist-ask-btn" type="button">
+                                Ask About This
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="wishlist-card urgent-card"
+                         data-category="machines"
+                         data-priority="high"
+                         data-item="3D Printer"
+                         data-type="Equipment & Machines">
+                        <p class="item-type">Fabrication</p>
+                        <h3>3D Printer</h3>
+                        <p>Supports rapid prototyping, custom brackets, mounts, and design iteration.</p>
+
+                        <div class="wishlist-meta">
+                            <span class="priority high">High Priority</span>
+                            <span class="status">Needed</span>
+                        </div>
+
+                        <div class="wishlist-actions">
+                            <button class="btn-primary wishlist-add-btn" type="button">+ Add Item</button>
+                            <button class="btn-secondary wishlist-ask-btn" type="button">
+                                Ask About This
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="wishlist-card"
+                         data-category="tools"
+                         data-priority="medium"
+                         data-item="Tool Chest"
+                         data-type="Equipment & Machines">
+                        <p class="item-type">Storage</p>
+                        <h3>Tool Chest</h3>
+                        <p>Provides organized storage for tools, parts, and repair equipment.</p>
+
+                        <div class="wishlist-meta">
+                            <span class="priority medium">Medium Priority</span>
+                            <span class="status">Needed</span>
+                        </div>
+
+                        <div class="wishlist-actions">
+                            <button class="btn-primary wishlist-add-btn" type="button">+ Add Item</button>
+                            <button class="btn-secondary wishlist-ask-btn" type="button">
+                                Ask About This
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div id="material-contact" class="support-contact">
+                    <div class="support-contact-info">
+                        <p class="section-kicker">Donate Materials</p>
+                        <h2>Have Tools or Equipment to Donate?</h2>
+                        <p>
+                            Material donations help Team 4179 build, repair, organize, and test our robot
+                            throughout the season.
+                        </p>
+
+                        <div class="contact-note">
+                            <strong>Not sure if we can use it?</strong>
+                            <span>Send us a message and we’ll let you know what would help the team most.</span>
+                        </div>
+                    </div>
+
+                    <form class="support-contact-form">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Email Address" required>
+
+                        <select id="materialDonationType" required>
+                            <option value="">Donation Type</option>
+                            <option value="Tools & Workshop">Tools & Workshop</option>
+                            <option value="Electronics">Electronics</option>
+                            <option value="Equipment & Machines">Equipment & Machines</option>
+                            <option value="General Supplies">General Supplies</option>
+                            <option value="Multiple Items">Multiple Items</option>
+                            <option value="Not sure yet">Not sure yet</option>
+                        </select>
+
+                        <input id="materialItemInput" type="text" placeholder="Item Name / Description" required>
+
+                        <select>
+                            <option value="">Item Condition</option>
+                            <option value="New">New</option>
+                            <option value="Used - Good Condition">Used - Good Condition</option>
+                            <option value="Needs Repair">Needs Repair</option>
+                            <option value="Not sure">Not sure</option>
+                        </select>
+
+                        <textarea id="materialMessage" 
+                            placeholder="Tell us what you would like to donate..." required>
+                        </textarea>
+
+                        <button type="submit">Offer Materials →</button>
+                    </form>
+                    
+                </div>
+            </section>
+
+            <!-- Volunteer Section -->
+            <section id="volunteer" class="support-panel">
+                <div class="section-header">
+                    <p class="section-kicker">Volunteer Support</p>
+                    <h2>Mentorship & Impact</h2>
+                    <p class="support-intro">
+                        Help students learn engineering, programming, leadership, and teamwork
+                        through real-world robotics experiences.                    
+                    </p>
+                </div>
+
+                <div class="volunteer-grid">
+
+                    <article class="volunteer-card">
+                        <div class="volunteer-icon">
+                            <img src="../images/icons/mentor.png" alt="Mentor Icon">
+                        </div>
+                        <p class="item-type">Mentorship</p>
+                        <h3>Mentor Students</h3>
+                        <p>
+                            Guide students in programming, mechanical design, electrical systems,
+                            CAD, strategy, or project planning.
+                        </p>
+
+                        <div class="volunteer-tags">
+                            <span>Flexible</span>
+                            <span>Technical</span>
+                            <span>High Impact</span>
+                        </div>
+
+                        <button class="volunteer-btn volunteer-contact-btn" data-interest="Mentor Students">
+                            Become a Mentor →
+                        </button>
+                    </article>
+                    
+                    <article class="volunteer-card">
+                        <div class="volunteer-icon">
+                            <img src="../images/icons/support.png" alt="Event Icon">
+                        </div>
+                            <p class="item-type">Events</p>
+                        <h3>Help at Outreach Events</h3>
+                        <p>
+                            Support STEM workshops, robot demonstrations, community events,
+                            and hands-on activities for younger students.
+                        </p>
+
+                        <div class="volunteer-tags">
+                            <span>Event-Based</span>
+                            <span>Community</span>
+                            <span>No Experience Needed</span>
+                        </div>
+
+                        <button class="volunteer-btn volunteer-contact-btn" data-interest="Help at Outreach Events">
+                            Join an Event →
+                        </button>
+                    </article>
+
+                    <article class="volunteer-card">
+
+                        <div class="volunteer-icon">
+                            <img src="../images/icons/event.png" alt="Support Icon">
+                        </div>
+
+                        <p class="item-type">Team Support</p>
+
+                        <h3>Support the Team</h3>
+
+                        <p>
+                            Help with organization, fundraising, travel logistics, communication,
+                            supplies, and team operations throughout the season.
+                        </p>
+
+                        <div class="volunteer-tags">
+                            <span>Flexible</span>
+                            <span>Non-Technical</span>
+                            <span>Operations</span>
+                        </div>
+
+                        <button class="volunteer-btn volunteer-contact-btn" data-interest="Support the Team">
+                            Help the Team →
+                        </button>
+
+                    </article>
+                </div>
+
+                <div class="volunteer-impact">
+                    <h3>Why It Matters</h3>
+                    <p>
+                        Every mentor and volunteer helps students gain confidence, technical skills,
+                        and real experience solving engineering challenges as a team.
+                    </p>
+                </div>
+
+                <!-- volunteer Contact-->
+                 <div id="volunteer-contact" class="support-contact">
+                    <div class="support-contact-info">
+                        <p class="section-kicker">Join the Team</p>
+                        <h2>Interested in Volunteering?</h2>
+                        <p>
+                            Whether you have technical experience or just want to support students,
+                            there’s a place for you on Team 4179.
+                        </p>
+
+                        <div class="contact-note">
+                            <strong>No experience required for many roles.</strong>
+                            <span>We welcom mentors, event helpers, and team supporters of all backgrounds.</span>
+                        </div>
+                    </div>
+
+                    <form class="support-contact-form">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Email Address" required>
+
+                        <select id="volunteerInterest" required>
+                            <option value="">Volunteer Interest</option>
+                            <option value="Mentor Students">Mentor Students</option>
+                            <option value="Help at Outreach Events">Help at Outreach Events</option>
+                            <option value="Support the Team">Support the Team</option>
+                            <option value="Not sure yet">Not sure yet</option>
+                        </select>
+
+                        <input type="text" placeholder="Skills / Background (optional)">
+
+                        <select>
+                            <option value="">Availability</option>
+                            <option value="Weekly">Weekly</option>
+                            <option value="Occasionally">Occasionally</option>
+                            <option value="Event-based">Event-based</option>
+                            <option value="Not sure yet">Not sure yet</option>
+                        </select>
+
+                        <textarea placeholder="Tell us how you'd like to help..." required></textarea>
+                        
+                        <button type="submit">Reach Out About Volunteering</button>
+                    </form>
+                 </div>
+
+
+            </section>
+
+        </main>
+
+
+
+        <script>
+            const menuToggle = document.getElementById('menuToggle');
+            const sideMenu = document.getElementById('sideMenu');
+            const overlay = document.getElementById('overlay');
+
+            menuToggle.addEventListener('click', () => {
+                menuToggle.classList.toggle('open');
+                sideMenu.classList.toggle('open');
+                overlay.classList.toggle('show');
+            });
+
+            overlay.addEventListener('click', () => {
+                menuToggle.classList.remove('open');
+                sideMenu.classList.remove('open');
+                overlay.classList.remove('show');
+            });
+
+            document.querySelectorAll('.side-menu a').forEach(link => {
+                link.addEventListener('click', () => {
+                    menuToggle.classList.remove('open');
+                    sideMenu.classList.remove('open');
+                    overlay.classList.remove('show');
+                });
+            });
+        </script>
+
+        <script>
+            const tabs = document.querySelectorAll('.support-tab');
+            const panels = document.querySelectorAll('.support-panel');
+            const indicator = document.querySelector ('.tab-indicator');
+            const tabsContainer = document.querySelector('.support-tabs');
+
+            function moveIndicator(tab) {
+                if (!tab || !indicator || !tabsContainer) return;
+
+                const tabRect = tab.getBoundingClientRect();
+                const containerRect = tabsContainer.getBoundingClientRect();
+
+                indicator.style.width = `${tabRect.width}px`;
+                indicator.style.height = `${tabRect.height}px`;
+                indicator.style.left = `${tabRect.left - containerRect.left}px`;
+                indicator.style.top = `${tabRect.top - containerRect.top}px`;
+            }
+
+            function activateTab(target) {
+                let activeTab = null;
+
+                tabs.forEach(tab => {
+                    const isActive = tab.dataset.target === target;
+                    tab.classList.toggle('active', isActive);
+
+                    if (isActive) {
+                        activeTab = tab;
+                    }
+                });
+
+                panels.forEach(panel => {
+                    panel.classList.toggle('active', panel.id === target);
+                });
+
+                moveIndicator(activeTab);
+            }
+
+            tabs.forEach(tab => {
+                tab.addEventListener('click', () => {
+                    const target = tab.dataset.target;
+
+                    activateTab(target);
+                    history.replaceState(null, "", `#${target}`);
+                });
+            });
+
+            window.addEventListener('load', () => {
+                const hash = window.location.hash.replace('#', '');
+                const validTab = document.querySelector(`.support-tab[data-target="${hash}"]`);
+
+                if (validTab) {
+                    activateTab(hash);
+                } else {
+                    activateTab('financial');
+                }
+            });
+
+            window.addEventListener('resize', () => {
+                const activeTab = document.querySelector('.support-tab.active');
+                moveIndicator(activeTab);
+            });
+        </script>
+
+        <script>
+        const searchInput = document.getElementById("wishlistSearch");
+        const filterButtons = document.querySelectorAll(".filter-buttons button");
+        const wishlistCards = document.querySelectorAll(".wishlist-card");
+
+        let currentFilter = "all";
+
+        function filterWishlist() {
+            const searchText = searchInput.value.toLowerCase();
+
+            wishlistCards.forEach(card => {
+                const cardText = card.innerText.toLowerCase();
+                const category = card.dataset.category;
+                const priority = card.dataset.priority;
+
+                const matchesSearch = cardText.includes(searchText);
+
+                const matchesFilter =
+                    currentFilter === "all" ||
+                    category === currentFilter ||
+                    priority === currentFilter;
+
+                card.style.display =
+                    matchesSearch && matchesFilter ? "block" : "none";
+            });
+        }
+
+        searchInput.addEventListener("input", filterWishlist);
+
+        filterButtons.forEach(button => {
+            button.addEventListener("click", () => {
+                filterButtons.forEach(btn => btn.classList.remove("active"));
+                button.classList.add("active");
+
+                currentFilter = button.dataset.filter;
+                filterWishlist();
+            });
+        });
+        </script>
+
+        <footer class="footer">
+
+            <!-- Brand + Mission -->
+            <div class="footer-brand-block">
+                <div class="footer-logo">4179</div>
+                <p class="footer-mission">
+                    Exploring robotics, inspiring innovation, and empowering future engineers.
+                </p>
+
+                <div class="footer-cta">
+                    <a href="../home.html#about">About Our Mission</a>
+                    <br>
+                    <a href="../home.html#join">Join Us</a>
+                </div>
+            </div>
+
+            <!-- Multi-column Navigation -->
+            <div class="footer-nav">
+                <div class="footer-col">
+                    <h4>TEAM</h4>
+                    <a href="../home.html#about">About Us</a>
+                    <br>
+                    <a href="../home.html#team">Members</a>
+                    <br>
+                    <a href="../home.html#robot">Our Robot</a>
+                    <br>
+                    <a href="../home.html#sponsors">Sponsors</a>
+                </div>
+
+                <div class="footer-col">
+                    <h4>ROBOTICS</h4>
+                    <a href="../gallery/gallery.html">View Gallery</a>
+                    <br>
+                    <a href="../outreach/outreach.html">STEM Outreach</a>
+                    <br>
+                    <a href="#news">News</a>
+                </div>
+
+                <div class="footer-col">
+                    <h4>RESOURCES</h4>
+                    <a href="../home.html#contact">Contact Us</a>
+                    <br>
+                    <a href="../home.html#support">Support Us</a>
+                    <br>
+                    <a href="../home.html#events">Events</a>
+                </div>
+            </div>
+
+            <!-- Legal -->
+            <div class="footer-bottom">
+                <span>© 2026 FRC Team 4179 — Tahisco Techs Robotics</span>
+                <span>Page Last Updated: Apr 26, 2026</span>
+                <span>Page Editor: Rhiannon Harpe</span>
+            </div>
+
+        </footer>
+
+        <script>
+        window.goToContact = function(level) {
+            const select = document.querySelector(".support-contact-form select");
+
+            if (select) {
+                select.value = level;
+            }
+
+            const contact = document.getElementById("financial-contact");
+
+            if (contact) {
+                contact.scrollIntoView({ behavior: "smooth", block: "center" });
+            }
+
+            contact.classList.add("highlight");
+            setTimeout(() => contact.classList.remove("highlight"), 1200);
+        };
+        </script>
+
+        <script>
+        </script>
+
+        <script src="../script.js"></script>
+
+    </body>
+</html>

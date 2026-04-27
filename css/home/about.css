@@ -1,0 +1,64 @@
+/* about section */
+.about {
+    background: #0d0d0d;
+    color: #E5E5E5;
+    padding: 90px 60px;
+}
+.about-header {
+    margin-bottom: 60px;
+    max-width: 700px;
+}
+.about-header h2 {
+    font-size: 56px;
+    margin: 0;
+    color: #ff1744;
+}
+.about-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 50px;
+    align-items: start;
+}
+.about-text p {
+    font-size: 22px;
+    line-height: 1.75;
+    margin: 0 0 24px;
+    color: rgba(255, 255, 255, 0.88);
+}
+.about-details {
+    display: grid;
+    gap: 18px;
+}
+.about-detail {
+    background: linear-gradient(180deg, #7d001f 0%, #5b0017 100%);
+    padding: 22px 24px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    transition: 0.25s ease;
+}
+.about-detail span {
+    display: block;
+    font-size: 11px;
+    color: rgba(255,255,255,0.6);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 8px;
+}
+.about-detail strong {
+    font-size: 18px;
+    color: white;
+}
+.about-subtitle {
+    font-size: 18px;
+    color: rgba(255,255,255,0.72);
+    max-width: 720px;
+    margin: 18px 0 0;
+}
+.about-detail:hover {
+    transform: translateY(-3px);
+    border-color: rgba(255,255,255,0.16);
+    background: #ff1744;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* Robot Section */

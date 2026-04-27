@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>4179 - Tahisco Techs</title>
+        <link rel="stylesheet" href="../css/home/style.css">
+        <link rel="stylesheet" href="../css/home/footer.css">
+        <link rel="stylesheet" href="../css/gallery/style.css">
+
+
+    </head>
+
+    <body>
+
+        <!-- > Navigation Bar -->
+        <header class="navbar">
+            <div class="nav-left">
+                <button class="nav-btn menu-toggle" id="menuToggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+
+            
+            <div class="nav-center">
+                <span class="nav-logo">4179</span>
+            </div>
+
+            <div class="nav-right">
+                <a href="../home.html" class="nav-action">HOME</a>
+            </div>
+        </header>
+
+        <!-- Side Drawer Menu-->
+            <div id="sideMenu" class ="side-menu">
+                <div class="side-menu-header">
+                    <div class="side-menu-logo">4179</div>
+                    <p class="side-menu-label">Navigation</p>
+                </div>
+                
+                <ul class="side-menu-list">
+                    <li><a href="../home.html#about">About Us<span>→</span></a></li>
+                    <li><a href="../home.html#robot">Our Robot<span>→</span></a></li>
+                    <li><a href="../home.html#team">Team Members<span>→</span></a></li>
+                    <li><a href="../support/support.html">Support Us<span>→</span></a></li>
+                    <li><a href="../home.html#contact">Contact<span>→</span></a></li>
+                    <li><a href="gallery.html">Gallery<span>→</span></a></li>
+                    <li><a href="../outreach/outreach.html">Outreach<span>→</span></a></li>
+                </ul>
+            </div>
+        <!-- Background Overlay -->
+        <div id="overlay" class="overlay"></div>
+
+        <!-- Gallery Section -->
+        <main class="gallery-page">
+            <!-- Page Intro -->
+            <section class="gallery-hero">
+                <p class="section-kicker">Team Moments</p>
+                <h1>Gallery</h1>
+                <p>
+                    Photos from our build season, competitions, outreach events, and team moments.
+                </p>
+            </section>
+            
+            <!-- Four Featured Four Cards -->
+            <section class="featured-gallery">
+                <article class="gallery-card">
+                    <div class="gallery-image"></div>
+                    <div class="gallery-overlay">
+                        <h3>Build Season</h3>
+                    </div>
+                </article>
+
+                <article class="gallery-card">
+                    <div class="gallery-image"></div>
+                    <div class="gallery-overlay">
+                        <h3>Competition</h3>
+                    </div>
+                </article>
+
+                <article class="gallery-card">
+                    <div class="gallery-image"></div>
+                    <div class="gallery-overlay">
+                        <h3>Robot Testing</h3>
+                    </div>
+                </article>
+
+                <article class="gallery-card">
+                    <div class="gallery-image"></div>
+                    <div class="gallery-overlay">
+                        <h3>Outreach</h3>
+                    </div>
+                </article>
+
+            </section>
+
+            <!-- Full Gallery -->
+            <section class="photo-archive">
+                <div class="archive-header">
+                    <h2>2026 Season Gallery</h2>
+                    <p>
+                        A collection of moments from Team 4179’s build season, competitions,
+                        robot testing, outreach events, and team activities.
+                    </p>
+                </div>
+
+                <div class="archive-grid">
+                    <div class="archive-item"></div>
+                    <div class="archive-item"></div>
+                    <div class="archive-item"></div>
+                    <div class="archive-item"></div>
+                    <div class="archive-item"></div>
+                    <div class="archive-item"></div>
+                    <div class="archive-item"></div>
+                    <div class="archive-item"></div>
+                </div>
+            </section>
+
+        <script>
+            const menuToggle = document.getElementById('menuToggle');
+            const sideMenu = document.getElementById('sideMenu');
+            const overlay = document.getElementById('overlay');
+
+            menuToggle.addEventListener('click', () => {
+                menuToggle.classList.toggle('open');
+                sideMenu.classList.toggle('open');
+                overlay.classList.toggle('show');
+            });
+
+            overlay.addEventListener('click', () => {
+                menuToggle.classList.remove('open');
+                sideMenu.classList.remove('open');
+                overlay.classList.remove('show');
+            });
+
+            document.querySelectorAll('.side-menu a').forEach(link => {
+                link.addEventListener('click', () => {
+                    menuToggle.classList.remove('open');
+                    sideMenu.classList.remove('open');
+                    overlay.classList.remove('show');
+                });
+            });
+        </script>
+
+        <footer class="footer">
+
+            <!-- Brand + Mission -->
+            <div class="footer-brand-block">
+                <div class="footer-logo">4179</div>
+                <p class="footer-mission">
+                    Exploring robotics, inspiring innovation, and empowering future engineers.
+                </p>
+
+                <div class="footer-cta">
+                    <a href="../home.html#about">About Our Mission</a>
+                    <br>
+                    <a href="../home.html#join">Join Us</a>
+                </div>
+            </div>
+
+            <!-- Multi-column Navigation -->
+            <div class="footer-nav">
+                <div class="footer-col">
+                    <h4>TEAM</h4>
+                    <a href="../home.html#about">About Us</a>
+                    <br>
+                    <a href="../home.html#team">Members</a>
+                    <br>
+                    <a href="../home.html#robot">Our Robot</a>
+                    <br>
+                    <a href="../home.html#sponsors">Sponsors</a>
+                </div>
+
+                <div class="footer-col">
+                    <h4>ROBOTICS</h4>
+                    <a href="./gallery.html">View Gallery</a>
+                    <br>
+                    <a href="../outreach/outreach.html">STEM Outreach</a>
+                    <br>
+                    <a href="#news">News</a>
+                </div>
+
+                <div class="footer-col">
+                    <h4>RESOURCES</h4>
+                    <a href="../home.html#contact">Contact Us</a>
+                    <br>
+                    <a href="../support/support.html">Support Us</a>
+                    <br>
+                    <a href="../home.html#events">Events</a>
+                </div>
+            </div>
+
+            <!-- Legal -->
+            <div class="footer-bottom">
+                <span>© 2026 FRC Team 4179 — Tahisco Techs Robotics</span>
+                <span>Page Last Updated: Apr 23, 2026</span>
+                <span>Page Editor: Rhiannon Harpe</span>
+            </div>
+
+        </footer>
+
+    </body>
+</html>

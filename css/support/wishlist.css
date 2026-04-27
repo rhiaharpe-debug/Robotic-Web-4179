@@ -1,0 +1,238 @@
+/* Wishlist Styles */
+.wishlist-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 40px;
+}
+
+.wishlist-card {
+    background: #151515;
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 12px;
+    padding: 24px;
+    transition: 0.25s ease;
+}
+
+.wishlist-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(255,255,255,0.18);
+}
+
+.wishlist-meta {
+    display: flex;
+    gap: 10px;
+    margin-top: 14px;
+}
+
+.wishlist-card h3 {
+    margin: 0 0 10px;
+    font-size: 20px;
+}
+
+.wishlist-card p {
+    color: rgba(255,255,255,0.7);
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+
+.priority {
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-weight: bold;
+    font-size: 11px;
+}
+
+.priority.high {
+    background: #ff1744;
+    color: white;
+}
+
+.priority.medium {
+    background: #ff9800;
+}
+
+.status {
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 11px;
+    background: rgba(255,255,255,0.08);
+    color: rgba(255,255,255,0.75);
+}
+
+.wishlist-actions {
+    margin-top: 16px;
+    display: flex;
+    gap: 10px;
+}
+
+.btn-primary {
+    background: #ff1744;
+    border: none;
+    padding: 10px 14px;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn-secondary {
+    background: transparent;
+    border: 1px solid rgba(255,255,255,0.2);
+    padding: 10px 14px;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.wishlist-category {
+    margin: 56px 0 24px;
+    padding: 14px 18px;
+    border-left: 5px solid #ff1744;
+    background: linear-gradient(90deg, rgba(255,23,68,0.18), rgba(255,23,68,0.02));
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    border-radius: 8px;
+
+}
+.item-type {
+    color: #ff5a5a;
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin: 0 0 10px;
+}
+
+/* Urgent Card Styles */
+
+.urgent-card {
+    position: relative;
+    background: linear-gradient(180deg, #1f0a12 0%, #151515 100%);
+    border-color: rgba(255, 23, 68, 0.45);
+    box-shadow: 0 0 24px rgba(255, 23, 68, 0.08);
+}
+
+.urgent-card::before {
+    content: "Urgent Need";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: #ff1744;
+    color: white;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    padding: 8px 18px;
+    border-radius: 12px 12px 0 0;
+}
+
+.urgent-card {
+    padding-top: 56px;
+}
+
+.urgent-card:hover {
+    border-color: #ff1744;
+    box-shadow: 0 12px 36px rgba(255, 23, 68, 0.18);
+}
+
+/* Toolbar */
+.wishlist-toolbar {
+    margin: 34px 0 38px;
+    padding: 22px;
+    background: rgba(255,255,255,0.035);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 18px;
+    display: flex;
+    gap: 18px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.wishlist-toolbar input {
+    flex: 1;
+    min-width: 260px;
+    background: #151515;
+    border: 1px solid rgba(255, 23, 68, 0.35);
+    color: white;
+    border-radius: 999px;
+    padding: 16px 22px;
+    font-size: 16px;
+    outline: none;
+    transition: 0.25s ease;
+    box-shadow: inset 0 0 0 1px rgba(255,255,255,0.03);
+}
+
+.wishlist-toolbar input::placeholder {
+    color: rgba(255,255,255,0.55);
+}
+
+.wishlist-toolbar input:focus {
+    background: #1a1a1a;
+    border-color: #ff1744;
+    box-shadow: 0 0 22px rgba(255, 23, 68, 0.22);
+}
+
+.filter-buttons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.filter-buttons button {
+    background: #141414;
+    color: rgba(255,255,255,0.8);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 999px;
+    padding: 12px 17px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.filter-buttons button:hover,
+.filter-buttons button.active {
+    background: #ff1744;
+    color: white;
+    border-color: #ff1744;
+    transform: translateY(-2px);
+}
+
+.wishlist-add-btn.added {
+    background: #1f7a3a;
+}
+
+.support-contact.highlight {
+    border-color: #ff1744;
+    box-shadow: 0 0 35px rgba(255, 23, 68, 0.35);
+}
+
+.input-highlight {
+    border-color: #ff1744 !important;
+    box-shadow: 0 0 18px rgba(255, 23, 68, 0.4);
+    transition: 0.2s ease;
+}
+
+
+@keyframes pulseHighlight {
+    0% {
+        box-shadow: 0 0 0 rgba(255,23,68,0);
+    }
+    50% {
+        box-shadow: 0 0 22px rgba(255,23,68,0.5);
+    }
+    100% {
+        box-shadow: 0 0 0 rgba(255,23,68,0);
+    }
+}
+
+.input-pulse {
+    animation: pulseHighlight 0.8s ease;
+}
+
+html {
+    scroll-behavior: smooth;
+}
